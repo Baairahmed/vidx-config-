@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "announcement": {
+    "enabled": false,
+    "id": "welcome_notice_1",
+    "title": "",
+    "message": "",
+    "actionLabel": "Watch Now",
+    "actionUrl": "",
+    "dismissible": true,
+    "minVersionCode": 0
+  },
+  "popup_notice": {
+    "enabled": false,
+    "id": "popup_notice_1",
+    "title": "",
+    "message": "",
+    "buttonLabel": "Open",
+    "actionUrl": "",
+    "forceUpdateMinVersionCode": 0
+  },
+  "hidden_channels": [],
+  "extra_live_channels": [],
+  "featured_items": []
+}
