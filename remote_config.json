@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "announcement": {
     "enabled": false,
     "id": "welcome_notice_1",
@@ -19,7 +19,12 @@
     "actionUrl": "",
     "forceUpdateMinVersionCode": 0
   },
-  "hidden_channels": [],
+  "hidden_channels": [
+    "Oman Sports TV",
+    "Oman Sports",
+    "Oman Sport",
+    "Oman Sports TV HD"
+  ],
   "extra_live_channels": [],
   "featured_items": []
 }
